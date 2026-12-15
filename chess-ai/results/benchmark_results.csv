@@ -1,0 +1,13 @@
+position,depth,trial,minimax_move,alpha_beta_move,score,minimax_nodes,alpha_beta_nodes,minimax_leaves,alpha_beta_leaves,cutoffs,minimax_ms,alpha_beta_ms,node_reduction_pct,time_reduction_pct
+Queen Capture,1,1,e4d5,e4d5,100,6,6,5,5,0,2.09,1.761,0.0,15.71
+Queen Capture,2,1,e4d5,e4d5,100,127,85,121,79,3,28.915,18.16,33.07,37.19
+Queen Capture,3,1,e4d5,e4d5,100,813,287,686,202,71,276.546,93.91,64.7,66.04
+Opening,1,1,g1h3,g1h3,0,21,21,20,20,0,7.252,6.638,0.0,8.46
+Opening,2,1,g1h3,g1h3,0,421,60,400,39,19,150.044,19.965,85.75,86.69
+Opening,3,1,g1h3,g1h3,0,9323,581,8902,519,38,3163.791,193.451,93.77,93.89
+Middlegame,1,1,c4f7,c4f7,100,34,34,33,33,0,23.591,22.684,0.0,3.84
+Middlegame,2,1,c4d5,c4d5,-100,1184,730,1150,696,31,429.286,226.024,38.34,47.35
+Middlegame,3,1,c4d5,c4d5,100,38323,2521,37139,2309,165,14962.871,1265.27,93.42,91.54
+Endgame,1,1,e3f4,e3f4,100,9,9,8,8,0,2.28,1.709,0.0,25.01
+Endgame,2,1,e3f4,e3f4,100,63,22,54,13,7,15.764,10.265,65.08,34.88
+Endgame,3,1,e3f4,e3f4,100,499,97,437,75,12,132.098,21.532,80.56,83.7
